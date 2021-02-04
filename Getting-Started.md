@@ -1,5 +1,3 @@
-Welcome to the rails-api wiki!
-
 Here is what we need to do to add new models. In this case, I'm adding a new model called `Industry` with an attribute named `name`:
 
 1. We start by writing in the console `rails g model Industry name:string`. This will create us the `industry.rb` with its rspec file and a migration with the following:
